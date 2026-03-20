@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#262626",
+              "inverse-on-surface": "#565555",
+              "on-error": "#450900",
+              "error-dim": "#d53d18",
+              "on-secondary-fixed-variant": "#8f3200",
+              "tertiary-fixed": "#fce047",
+              "on-secondary": "#3e1100",
+              "secondary-container": "#a63b00",
+              "secondary": "#ff7436",
+              "tertiary": "#ffeea5",
+              "primary": "#f3ffca",
+              "on-tertiary-container": "#5d5000",
+              "primary-dim": "#beee00",
+              "secondary-fixed-dim": "#ffb193",
+              "surface-container": "#1a1a1a",
+              "on-secondary-container": "#fff6f3",
+              "surface-container-high": "#20201f",
+              "primary-fixed-dim": "#beee00",
+              "primary-container": "#cafd00",
+              "surface-tint": "#f3ffca",
+              "on-background": "#ffffff",
+              "surface-container-low": "#131313",
+              "inverse-primary": "#516700",
+              "on-error-container": "#ffd2c8",
+              "on-primary-container": "#4a5e00",
+              "surface-bright": "#2c2c2c",
+              "outline": "#767575",
+              "on-secondary-fixed": "#601f00",
+              "tertiary-dim": "#edd13a",
+              "primary-fixed": "#cafd00",
+              "on-primary": "#516700",
+              "inverse-surface": "#fcf9f8",
+              "on-tertiary": "#665800",
+              "surface-container-highest": "#262626",
+              "on-tertiary-fixed": "#483d00",
+              "on-tertiary-fixed-variant": "#685900",
+              "on-surface-variant": "#adaaaa",
+              "tertiary-container": "#fce047",
+              "error-container": "#b92902",
+              "on-surface": "#ffffff",
+              "surface-container-lowest": "#000000",
+              "secondary-fixed": "#ffc5ae",
+              "surface": "#0e0e0e",
+              "surface-dim": "#0e0e0e",
+              "error": "#ff7351",
+              "tertiary-fixed-dim": "#edd13a",
+              "background": "#0e0e0e",
+              "secondary-dim": "#ff7436",
+              "on-primary-fixed-variant": "#526900",
+              "outline-variant": "#484847",
+              "on-primary-fixed": "#3a4a00"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 dark:bg-[#0e0e0e]/60 backdrop-blur-xl no-border bg-gradient-to-b from-[#1a1a1a] to-transparent shadow-[0_0_20px_rgba(243,255,202,0.1)]">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-[1440px] mx-auto">
+<div class="text-2xl font-black italic text-[#f3ffca] tracking-tighter font-['Space_Grotesk'] uppercase">
+                KINETIC
+            </div>
+<div class="hidden md:flex items-center gap-10 font-['Space_Grotesk'] uppercase tracking-tight">
+<a class="text-white/70 hover:text-[#f3ffca] transition-colors hover:scale-105 transition-transform duration-200" href="index.html">Home</a>
+<a class="text-white/70 hover:text-[#f3ffca] transition-colors hover:scale-105 transition-transform duration-200" href="classes_schedule.html">Classes</a>
+<a class="text-white/70 hover:text-[#f3ffca] transition-colors hover:scale-105 transition-transform duration-200" href="trainer_community.html">Trainers</a>
+<a class="text-[#f3ffca] border-b-2 border-[#f3ffca] pb-1 hover:scale-105 transition-transform duration-200" href="pricing.html">Pricing</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-headline font-bold uppercase tracking-tight rounded-sm hover:scale-105 transition-transform duration-200 active:scale-95 duration-100">
+                Join Now
+            </button>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="px-8 md:px-20 mb-20 relative overflow-hidden">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-5 gap-12 items-end">
+<div class="lg:col-span-3">
+<h1 class="font-headline text-6xl md:text-8xl font-black uppercase tracking-tighter leading-[0.9] mb-8">
+                        CHOOSE YOUR <span class="text-primary italic">VELOCITY.</span>
+</h1>
+<p class="font-body text-xl text-on-surface-variant max-w-xl">
+                        Elite-tier performance tracking, recovery science, and world-class coaching. Access the digital athlete ecosystem.
+                    </p>
+</div>
+<div class="lg:col-span-2 hidden lg:block">
+<div class="p-8 bg-surface-container-highest border-l-4 border-primary">
+<span class="font-label text-xs text-primary mb-2 block tracking-[0.2em]">SYSTEM STATUS</span>
+<p class="font-headline text-2xl font-bold uppercase italic text-on-surface">98.4% PEAK CAPACITY REACHED</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Bento Grid -->
+<section class="px-8 md:px-20 mb-32">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Core Tier -->
+<div class="bg-surface-container-low p-10 flex flex-col h-full hover:bg-surface-container transition-colors duration-500 group relative">
+<div class="mb-12">
+<span class="font-label text-sm text-outline mb-4 block tracking-widest uppercase">STATION 01</span>
+<h3 class="font-headline text-4xl font-black uppercase italic mb-2">Core</h3>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-black text-primary">$49</span>
+<span class="font-label text-outline uppercase">/ Month</span>
+</div>
+</div>
+<ul class="space-y-6 mb-12 flex-grow">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-on-surface-variant uppercase text-sm tracking-wide">24/7 Global Access</span>
+</li>
+<li class="flex items-center gap-4 text-on-surface-variant/40">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="font-body uppercase text-sm tracking-wide line-through">Personal Trainer</span>
+</li>
+<li class="flex items-center gap-4 text-on-surface-variant/40">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="font-body uppercase text-sm tracking-wide line-through">Recovery Lounge</span>
+</li>
+</ul>
+<button class="w-full py-4 border border-primary/20 hover:border-primary text-primary font-headline font-bold uppercase tracking-widest transition-all duration-300">
+                        Initialize
+                    </button>
+</div>
+<!-- Elite Tier (Highlighted) -->
+<div class="bg-surface-container-highest p-10 flex flex-col h-full relative overflow-hidden group">
+<!-- Glow effect -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/10 blur-[80px] rounded-full"></div>
+<div class="absolute top-0 right-0 bg-primary text-on-primary px-4 py-1 font-label text-xs font-black uppercase tracking-tighter italic">
+                        Best Value
+                    </div>
+<div class="mb-12">
+<span class="font-label text-sm text-primary mb-4 block tracking-widest uppercase">STATION 02</span>
+<h3 class="font-headline text-4xl font-black uppercase italic mb-2">Elite</h3>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-black text-primary">$89</span>
+<span class="font-label text-outline uppercase">/ Month</span>
+</div>
+</div>
+<ul class="space-y-6 mb-12 flex-grow">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-on-surface uppercase text-sm tracking-wide font-bold">24/7 Global Access</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-on-surface uppercase text-sm tracking-wide font-bold">2 Monthly PT Sessions</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-on-surface uppercase text-sm tracking-wide font-bold">Recovery Lounge (Basic)</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-on-surface uppercase text-sm tracking-wide font-bold">Digital Performance HUD</span>
+</li>
+</ul>
+<button class="w-full py-4 primary-gradient text-on-primary font-headline font-black uppercase tracking-widest shadow-[0_0_20px_rgba(243,255,202,0.2)] hover:scale-[1.02] transition-transform duration-200">
+                        Elevate Now
+                    </button>
+</div>
+<!-- Supreme Tier -->
+<div class="bg-surface-container-low p-10 flex flex-col h-full hover:bg-surface-container transition-colors duration-500 group relative">
+<div class="mb-12">
+<span class="font-label text-sm text-secondary mb-4 block tracking-widest uppercase">STATION 03</span>
+<h3 class="font-headline text-4xl font-black uppercase italic mb-2">Supreme</h3>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-black text-secondary">$149</span>
+<span class="font-label text-outline uppercase">/ Month</span>
+</div>
+</div>
+<ul class="space-y-6 mb-12 flex-grow">
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-on-surface-variant uppercase text-sm tracking-wide">Unlimited PT Sessions</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-on-surface-variant uppercase text-sm tracking-wide">Elite Cryo &amp; Sauna Access</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-on-surface-variant uppercase text-sm tracking-wide">Custom Nutrition Matrix</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-on-surface-variant uppercase text-sm tracking-wide">Guest Pass (2/Mo)</span>
+</li>
+</ul>
+<button class="w-full py-4 border border-secondary/20 hover:border-secondary text-secondary font-headline font-bold uppercase tracking-widest transition-all duration-300">
+                        Go Infinite
+                    </button>
+</div>
+</div>
+</section>
+<!-- Perks Detail - Performance HUD Style -->
+<section class="px-8 md:px-20 mb-32">
+<div class="max-w-[1440px] mx-auto">
+<div class="grid-bg border border-outline-variant p-12 relative">
+<div class="flex justify-between items-start mb-16 border-b border-outline-variant pb-8">
+<div>
+<h2 class="font-headline text-4xl font-black uppercase italic mb-2">SYSTEM PERKS</h2>
+<p class="font-label text-primary tracking-widest uppercase">Feature Matrix v4.2</p>
+</div>
+<div class="text-right">
+<span class="material-symbols-outlined text-6xl text-primary/20">rebase_edit</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<div class="space-y-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary-container/10 border border-primary/20">
+<span class="material-symbols-outlined text-primary">schedule</span>
+</div>
+<h4 class="font-headline font-bold uppercase italic tracking-tight">24/7 Access</h4>
+<p class="font-body text-sm text-on-surface-variant">Unrestricted entry to all global labs. Your performance doesn't sleep.</p>
+</div>
+<div class="space-y-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary-container/10 border border-primary/20">
+<span class="material-symbols-outlined text-primary">monitoring</span>
+</div>
+<h4 class="font-headline font-bold uppercase italic tracking-tight">Biometric HUD</h4>
+<p class="font-body text-sm text-on-surface-variant">Real-time data visualization of heart rate, power output, and fatigue levels.</p>
+</div>
+<div class="space-y-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary-container/10 border border-primary/20">
+<span class="material-symbols-outlined text-primary">spa</span>
+</div>
+<h4 class="font-headline font-bold uppercase italic tracking-tight">Recovery Lounge</h4>
+<p class="font-body text-sm text-on-surface-variant">Cryotherapy, infrared saunas, and hyperbaric chambers for rapid reset.</p>
+</div>
+<div class="space-y-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary-container/10 border border-primary/20">
+<span class="material-symbols-outlined text-primary">groups</span>
+</div>
+<h4 class="font-headline font-bold uppercase italic tracking-tight">Pro Trainers</h4>
+<p class="font-body text-sm text-on-surface-variant">Work with biomechanics experts to optimize every movement pattern.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA & Signup Sidebar Reveal (Layout Shift) -->
+<section class="px-8 md:px-20 mb-32">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-7">
+<div class="aspect-video bg-surface-container overflow-hidden relative border-t-4 border-secondary">
+<img alt="Gym Athlete Training" class="w-full h-full object-cover opacity-60 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Athlete training in a futuristic high-tech gym" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUd2bt2yQkSS37LSjizgO1sQQ9vToiSwXxOaMVMiI7OeRohNTEX5JFmlbIcxyuL-V_6wt5fYLyXtfsfn4ffMCs6ruSbBESAmXpezgPkRqHMDbApUQHu1dZIhniPttWoiriyE-Xw0XNUoxuXJKLKVJ-V2i_a8Le-C6pCi_Fac7DEkwGfjN8OZAbiIegm7C6Z6EYV9ulUu-llZvO6B8bCpz2VdtyAThvwwiBE0CI0W7K83SRbCULgjfs8omSOwkPIZpKF0q5NnlBgIPG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="bg-surface-bright p-12 border-b-8 border-primary">
+<h2 class="font-headline text-3xl font-black uppercase italic mb-8">INITIALIZE ACCOUNT</h2>
+<form class="space-y-6">
+<div class="relative">
+<input class="w-full bg-surface-container-highest border-0 border-b border-outline-variant focus:border-primary focus:ring-0 text-on-surface placeholder:text-outline py-4 font-label uppercase tracking-widest transition-all" placeholder="FULL NAME" type="text"/>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-container-highest border-0 border-b border-outline-variant focus:border-primary focus:ring-0 text-on-surface placeholder:text-outline py-4 font-label uppercase tracking-widest transition-all" placeholder="EMAIL ADDRESS" type="email"/>
+</div>
+<div class="relative">
+<select class="w-full bg-surface-container-highest border-0 border-b border-outline-variant focus:border-primary focus:ring-0 text-on-surface py-4 font-label uppercase tracking-widest transition-all">
+<option value="">SELECT PLAN</option>
+<option value="core">CORE - $49</option>
+<option value="elite">ELITE - $89</option>
+<option value="supreme">SUPREME - $149</option>
+</select>
+</div>
+<div class="pt-4">
+<button class="w-full py-6 bg-primary text-on-primary font-headline font-black uppercase tracking-[0.3em] text-lg hover:bg-primary-container transition-colors active:scale-95" type="submit">
+                                    START PROTOCOL
+                                </button>
+<p class="text-xs text-outline mt-4 text-center font-label tracking-tighter uppercase">By joining, you agree to the Kinetic biometric data policy.</p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-20 pb-10 bg-[#0e0e0e] tonal-shift bg-[#131313] flat no-shadows">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 md:px-20 w-full max-w-[1440px] mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="text-4xl font-black text-[#1a1a1a] font-headline uppercase mb-6" style="color: #262626;">KINETIC</div>
+<p class="font-body text-sm text-[#484847] max-w-sm mb-8 leading-relaxed">
+                    THE WORLD'S FIRST CYBER-PERFORMANCE ECOSYSTEM. WE DON'T JUST TRAIN ATHLETES; WE ENGINEER THEM.
+                </p>
+<div class="font-['Space_Grotesk'] text-sm uppercase tracking-widest text-[#484847]">
+                    © 2024 KINETIC CYBER-PERFORMANCE. ALL RIGHTS RESERVED.
+                </div>
+</div>
+<div>
+<h4 class="font-headline font-bold text-[#f3ffca] uppercase tracking-widest mb-6">EXPLORE</h4>
+<ul class="space-y-4 font-['Space_Grotesk'] text-sm uppercase tracking-widest">
+<li><a class="text-[#484847] hover:text-[#ff7436] transition-colors" href="#">Locations</a></li>
+<li><a class="text-[#484847] hover:text-[#ff7436] transition-colors" href="#">Contact</a></li>
+<li><a class="text-[#484847] hover:text-[#ff7436] transition-colors" href="#">Newsletter</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold text-[#f3ffca] uppercase tracking-widest mb-6">SOCIAL</h4>
+<ul class="space-y-4 font-['Space_Grotesk'] text-sm uppercase tracking-widest">
+<li><a class="text-[#484847] hover:text-[#ff7436] transition-colors" href="#">Instagram</a></li>
+<li><a class="text-[#484847] hover:text-[#ff7436] transition-colors" href="#">YouTube</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

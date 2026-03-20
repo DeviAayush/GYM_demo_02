@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#262626",
+              "inverse-on-surface": "#565555",
+              "on-error": "#450900",
+              "error-dim": "#d53d18",
+              "on-secondary-fixed-variant": "#8f3200",
+              "tertiary-fixed": "#fce047",
+              "on-secondary": "#3e1100",
+              "secondary-container": "#a63b00",
+              "secondary": "#ff7436",
+              "tertiary": "#ffeea5",
+              "primary": "#f3ffca",
+              "on-tertiary-container": "#5d5000",
+              "primary-dim": "#beee00",
+              "secondary-fixed-dim": "#ffb193",
+              "surface-container": "#1a1a1a",
+              "on-secondary-container": "#fff6f3",
+              "surface-container-high": "#20201f",
+              "primary-fixed-dim": "#beee00",
+              "primary-container": "#cafd00",
+              "surface-tint": "#f3ffca",
+              "on-background": "#ffffff",
+              "surface-container-low": "#131313",
+              "inverse-primary": "#516700",
+              "on-error-container": "#ffd2c8",
+              "on-primary-container": "#4a5e00",
+              "surface-bright": "#2c2c2c",
+              "outline": "#767575",
+              "on-secondary-fixed": "#601f00",
+              "tertiary-dim": "#edd13a",
+              "primary-fixed": "#cafd00",
+              "on-primary": "#516700",
+              "inverse-surface": "#fcf9f8",
+              "on-tertiary": "#665800",
+              "surface-container-highest": "#262626",
+              "on-tertiary-fixed": "#483d00",
+              "on-tertiary-fixed-variant": "#685900",
+              "on-surface-variant": "#adaaaa",
+              "tertiary-container": "#fce047",
+              "error-container": "#b92902",
+              "on-surface": "#ffffff",
+              "surface-container-lowest": "#000000",
+              "secondary-fixed": "#ffc5ae",
+              "surface": "#0e0e0e",
+              "surface-dim": "#0e0e0e",
+              "error": "#ff7351",
+              "tertiary-fixed-dim": "#edd13a",
+              "background": "#0e0e0e",
+              "secondary-dim": "#ff7436",
+              "on-primary-fixed-variant": "#526900",
+              "outline-variant": "#484847",
+              "on-primary-fixed": "#3a4a00"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 dark:bg-[#0e0e0e]/60 backdrop-blur-xl shadow-[0_0_20px_rgba(243,255,202,0.1)] no-border bg-gradient-to-b from-[#1a1a1a] to-transparent">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-[1440px] mx-auto">
+<div class="text-2xl font-black italic text-[#f3ffca] tracking-tighter font-headline">KINETIC</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-headline uppercase tracking-tight text-white/70 hover:text-[#f3ffca] transition-colors hover:scale-105 transition-transform duration-200" href="index.html">Home</a>
+<a class="font-headline uppercase tracking-tight text-[#f3ffca] border-b-2 border-[#f3ffca] pb-1 hover:scale-105 transition-transform duration-200" href="classes_schedule.html">Classes</a>
+<a class="font-headline uppercase tracking-tight text-white/70 hover:text-[#f3ffca] transition-colors hover:scale-105 transition-transform duration-200" href="trainer_community.html">Trainers</a>
+<a class="font-headline uppercase tracking-tight text-white/70 hover:text-[#f3ffca] transition-colors hover:scale-105 transition-transform duration-200" href="pricing.html">Pricing</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-headline font-bold uppercase tracking-wider rounded-sm hover:scale-105 active:scale-95 transition-all duration-200 shadow-[0_0_15px_rgba(243,255,202,0.2)]">
+                Join Now
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Header -->
+<section class="px-8 md:px-20 mb-20 relative overflow-hidden">
+<div class="absolute -right-20 -top-20 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="max-w-[1440px] mx-auto relative z-10">
+<span class="font-label text-secondary uppercase tracking-[0.3em] text-xs font-bold mb-4 block">Engineered for Performance</span>
+<h1 class="font-headline text-5xl md:text-8xl font-black uppercase tracking-tighter leading-[0.9] max-w-4xl">
+                    CYBER<br/><span class="text-primary italic">CLASSES</span> 0.24
+                </h1>
+<div class="mt-8 flex flex-wrap gap-4">
+<button class="bg-surface-container-highest border border-primary/20 px-6 py-3 font-label uppercase text-sm tracking-widest text-primary hover:bg-primary hover:text-on-primary transition-all duration-300">
+                        View All Programs
+                    </button>
+<button class="bg-transparent border border-outline-variant px-6 py-3 font-label uppercase text-sm tracking-widest text-on-surface-variant hover:border-on-surface transition-all duration-300">
+                        Download PDF
+                    </button>
+</div>
+</div>
+</section>
+<!-- Signature Programs: Bento Grid -->
+<section class="px-8 md:px-20 mb-32 max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<!-- Cyber HIIT -->
+<div class="md:col-span-7 relative group overflow-hidden bg-surface-container rounded-sm border-l-4 border-primary">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 grayscale group-hover:scale-110 group-hover:grayscale-0 transition-all duration-700" data-alt="Intense athlete doing battle ropes in dark gym" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE0ifvdYqwJFdCf5-XX-U4sJN7xs6HxGtEid5rUyo0M6wrZcSa9NTRu6AOuDDbTRScQxTsw8jxIV6LH31eEoxyZc3sPixHB-tSyiSmBLWuDff9R33CgDvtIm_3Iip3ImaGmz9vWuO3q5IBzqAhh9jPEuSpQn_NkodkBiIvKoitQJ9G1CdvWhJMpGK4-kzER86XQJPRmfnEdVrWr0nl4mW-SVjF2QvbcQOinn9Gshb22CNmUygKnq4QI3Bb3pUVC7sFMd_ZIRlnGzBo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="relative z-20 p-10 h-full flex flex-col justify-end">
+<span class="font-label text-primary text-xs tracking-widest bg-primary/10 self-start px-3 py-1 mb-4">HIGH INTENSITY</span>
+<h3 class="font-headline text-4xl md:text-6xl font-black uppercase tracking-tighter mb-4">Cyber HIIT</h3>
+<p class="font-body text-on-surface-variant max-w-md mb-8">Data-driven intervals designed to push heart rate zones to the absolute limit. Real-time biometric feedback included.</p>
+<button class="bg-primary text-on-primary w-fit px-8 py-3 font-label uppercase font-bold tracking-widest group-hover:shadow-[0_0_20px_rgba(243,255,202,0.4)] transition-all">
+                            Book Session
+                        </button>
+</div>
+</div>
+<!-- Neon Flow Yoga -->
+<div class="md:col-span-5 grid grid-rows-2 gap-6">
+<div class="relative group overflow-hidden bg-surface-container-high rounded-sm">
+<img class="absolute inset-0 w-full h-full object-cover opacity-40 grayscale group-hover:scale-110 group-hover:grayscale-0 transition-all duration-700" data-alt="Yoga practitioner in neon lit studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhooOn_y89ytTG47XaJgg7Wx_LhoAR3XKwC9Z7Rn4iFy7Z3hJjbx7JvG97uVNnZKc8JyE4rN7-dN7QCBqntTQ6ZZh4Rcti1g7r25UHiK-aE876sMx2S9Lhw02gNMdv1SOpfwE_LtAiOikuGRVYL-8X7znzFlBImlW5bDeO7qNZ74UDvtqdCae2Kjx4yWVUbkSbIyw_qHn6E6uKSAZ-C_W_c4meP80EHlO3Xwl9dZ7Zb5zY_oP1DLsoFTMwxqk5eUnL9nqoJ77DqudT"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-high to-transparent"></div>
+<div class="relative z-20 p-8 h-full flex flex-col justify-center">
+<span class="font-label text-secondary text-xs tracking-widest mb-2 uppercase">RECOVERY &amp; FLOW</span>
+<h3 class="font-headline text-3xl font-black uppercase tracking-tight mb-2">Neon Flow</h3>
+<p class="font-body text-sm text-on-surface-variant max-w-xs mb-4">Immersive mobility training under UV spectrum lighting.</p>
+<a class="text-primary font-label text-xs uppercase tracking-[0.2em] flex items-center gap-2" href="#">
+                                Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Iron Logic Lifting -->
+<div class="relative group overflow-hidden bg-surface-container-highest rounded-sm">
+<img class="absolute inset-0 w-full h-full object-cover opacity-40 grayscale group-hover:scale-110 group-hover:grayscale-0 transition-all duration-700" data-alt="Heavy weight lifting equipment in high tech gym" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1xxvJpboHlStZ7xTOIrTJoAR5L5bDQVf6BqxebLLR_W3brPjJXPYJmsDyhZJ_IN40qVCUHHWWlDP8Pj7qOq6Fq7HORNjRbppp75ui6iLC633CoAFCppkpzoadZB0RjNNT58jRPuV8TWmQ8m3SvQ7t07RG3qn6EEcM-x0hb1HG-HiqT7SlOgT8M_o6thDFyi0LdC0KvHtFFf9tOz0TyWZzZGv-brlZejqucqwvQhy1YwTMo5jWDEFBCaU2JPvF9pjqjtDJ56hME-OW"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-highest to-transparent"></div>
+<div class="relative z-20 p-8 h-full flex flex-col justify-center">
+<span class="font-label text-tertiary text-xs tracking-widest mb-2 uppercase">STRENGTH ARCHITECTURE</span>
+<h3 class="font-headline text-3xl font-black uppercase tracking-tight mb-2">Iron Logic</h3>
+<p class="font-body text-sm text-on-surface-variant max-w-xs mb-4">Precision strength training focusing on mechanical advantage and neural load.</p>
+<a class="text-primary font-label text-xs uppercase tracking-[0.2em] flex items-center gap-2" href="#">
+                                Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter & Schedule Section -->
+<section class="px-8 md:px-20 max-w-[1440px] mx-auto mb-32">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-8">
+<div>
+<h2 class="font-headline text-4xl font-black uppercase tracking-tighter mb-4">Weekly Schedule</h2>
+<div class="flex flex-wrap gap-3">
+<button class="px-5 py-2 bg-primary text-on-primary font-label text-xs uppercase tracking-widest font-bold rounded-full">All Disciplines</button>
+<button class="px-5 py-2 bg-surface-container-high text-on-surface-variant font-label text-xs uppercase tracking-widest hover:text-primary transition-colors rounded-full">Strength</button>
+<button class="px-5 py-2 bg-surface-container-high text-on-surface-variant font-label text-xs uppercase tracking-widest hover:text-primary transition-colors rounded-full">Cardio</button>
+<button class="px-5 py-2 bg-surface-container-high text-on-surface-variant font-label text-xs uppercase tracking-widest hover:text-primary transition-colors rounded-full">Mind &amp; Body</button>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-low p-2 rounded-sm border border-outline-variant/10">
+<button class="p-2 text-primary hover:bg-surface-container rounded-sm"><span class="material-symbols-outlined">chevron_left</span></button>
+<span class="font-headline uppercase font-bold tracking-tight px-4">OCT 21 - OCT 27</span>
+<button class="p-2 text-primary hover:bg-surface-container rounded-sm"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<!-- Performance HUD Timetable -->
+<div class="hud-grid border border-outline-variant/20 overflow-x-auto">
+<div class="min-w-[1000px]">
+<!-- Days Header -->
+<div class="grid grid-cols-8 border-b border-outline-variant/20">
+<div class="p-6 border-r border-outline-variant/20 bg-surface-container-low font-label text-[10px] text-on-surface-variant uppercase tracking-[0.3em]">TIME / UTC</div>
+<div class="p-6 text-center font-headline font-black uppercase tracking-widest">MON</div>
+<div class="p-6 text-center font-headline font-black uppercase tracking-widest">TUE</div>
+<div class="p-6 text-center font-headline font-black uppercase tracking-widest text-primary">WED</div>
+<div class="p-6 text-center font-headline font-black uppercase tracking-widest">THU</div>
+<div class="p-6 text-center font-headline font-black uppercase tracking-widest">FRI</div>
+<div class="p-6 text-center font-headline font-black uppercase tracking-widest">SAT</div>
+<div class="p-6 text-center font-headline font-black uppercase tracking-widest">SUN</div>
+</div>
+<!-- Time Slots -->
+<!-- 06:00 -->
+<div class="grid grid-cols-8 border-b border-outline-variant/20 hover:bg-white/5 transition-colors group">
+<div class="p-6 border-r border-outline-variant/20 bg-surface-container-low font-label text-sm font-bold text-primary">06:00</div>
+<div class="p-2">
+<div class="bg-primary/5 p-4 h-full border-l-2 border-primary">
+<p class="font-headline text-xs font-bold uppercase mb-1">Cyber HIIT</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Alex V.</p>
+</div>
+</div>
+<div class="p-2"></div>
+<div class="p-2">
+<div class="bg-primary/5 p-4 h-full border-l-2 border-primary">
+<p class="font-headline text-xs font-bold uppercase mb-1">Cyber HIIT</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Alex V.</p>
+</div>
+</div>
+<div class="p-2"></div>
+<div class="p-2">
+<div class="bg-primary/5 p-4 h-full border-l-2 border-primary">
+<p class="font-headline text-xs font-bold uppercase mb-1">Cyber HIIT</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Alex V.</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-secondary/5 p-4 h-full border-l-2 border-secondary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-secondary">AM Grinder</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Marcus K.</p>
+</div>
+</div>
+<div class="p-2"></div>
+</div>
+<!-- 09:00 -->
+<div class="grid grid-cols-8 border-b border-outline-variant/20 hover:bg-white/5 transition-colors">
+<div class="p-6 border-r border-outline-variant/20 bg-surface-container-low font-label text-sm font-bold text-primary">09:00</div>
+<div class="p-2"></div>
+<div class="p-2">
+<div class="bg-tertiary/5 p-4 h-full border-l-2 border-tertiary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-tertiary">Neon Flow</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Sarah J.</p>
+</div>
+</div>
+<div class="p-2"></div>
+<div class="p-2">
+<div class="bg-tertiary/5 p-4 h-full border-l-2 border-tertiary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-tertiary">Neon Flow</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Sarah J.</p>
+</div>
+</div>
+<div class="p-2"></div>
+<div class="p-2">
+<div class="bg-tertiary/5 p-4 h-full border-l-2 border-tertiary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-tertiary">Power Yoga</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Sarah J.</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-tertiary/5 p-4 h-full border-l-2 border-tertiary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-tertiary">Power Yoga</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Sarah J.</p>
+</div>
+</div>
+</div>
+<!-- 17:00 -->
+<div class="grid grid-cols-8 border-b border-outline-variant/20 hover:bg-white/5 transition-colors">
+<div class="p-6 border-r border-outline-variant/20 bg-surface-container-low font-label text-sm font-bold text-primary">17:00</div>
+<div class="p-2">
+<div class="bg-secondary/5 p-4 h-full border-l-2 border-secondary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-secondary">Iron Logic</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Dr. Drax</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-secondary/5 p-4 h-full border-l-2 border-secondary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-secondary">Iron Logic</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Dr. Drax</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-secondary/5 p-4 h-full border-l-2 border-secondary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-secondary">Iron Logic</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Dr. Drax</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-secondary/5 p-4 h-full border-l-2 border-secondary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-secondary">Iron Logic</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Dr. Drax</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-secondary/5 p-4 h-full border-l-2 border-secondary">
+<p class="font-headline text-xs font-bold uppercase mb-1 text-secondary">Iron Logic</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Dr. Drax</p>
+</div>
+</div>
+<div class="p-2"></div>
+<div class="p-2"></div>
+</div>
+<!-- 19:00 -->
+<div class="grid grid-cols-8 hover:bg-white/5 transition-colors">
+<div class="p-6 border-r border-outline-variant/20 bg-surface-container-low font-label text-sm font-bold text-primary">19:00</div>
+<div class="p-2">
+<div class="bg-primary/5 p-4 h-full border-l-2 border-primary">
+<p class="font-headline text-xs font-bold uppercase mb-1">Cyber HIIT</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Alex V.</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-primary/5 p-4 h-full border-l-2 border-primary">
+<p class="font-headline text-xs font-bold uppercase mb-1">The Surge</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Alex V.</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-primary/5 p-4 h-full border-l-2 border-primary">
+<p class="font-headline text-xs font-bold uppercase mb-1">Cyber HIIT</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Alex V.</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-primary/5 p-4 h-full border-l-2 border-primary">
+<p class="font-headline text-xs font-bold uppercase mb-1">The Surge</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Alex V.</p>
+</div>
+</div>
+<div class="p-2">
+<div class="bg-primary/5 p-4 h-full border-l-2 border-primary">
+<p class="font-headline text-xs font-bold uppercase mb-1">Cyber HIIT</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase">Alex V.</p>
+</div>
+</div>
+<div class="p-2"></div>
+<div class="p-2"></div>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-center">
+<p class="font-body text-on-surface-variant text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-base">info</span>
+                    All evening sessions include complimentary post-workout nutrient replenishment.
+                </p>
+</div>
+</section>
+<!-- Dynamic CTA -->
+<section class="px-8 md:px-20 mb-32">
+<div class="max-w-[1440px] mx-auto bg-surface-container p-12 md:p-24 relative overflow-hidden flex flex-col items-center text-center">
+<div class="absolute inset-0 hud-grid opacity-20"></div>
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+<div class="relative z-10">
+<h2 class="font-headline text-4xl md:text-6xl font-black uppercase tracking-tighter mb-8 max-w-2xl">Ready to optimize your performance?</h2>
+<p class="font-body text-lg text-on-surface-variant mb-10 max-w-xl">Join the elite network of digital athletes. First class is on us if you register today.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-on-primary px-10 py-4 font-headline font-bold uppercase tracking-widest text-lg hover:shadow-[0_0_30px_rgba(243,255,202,0.3)] transition-all">
+                            Claim Free Pass
+                        </button>
+<button class="border border-outline-variant px-10 py-4 font-headline font-bold uppercase tracking-widest text-lg hover:border-primary transition-all">
+                            Consult Specialist
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] w-full pt-20 pb-10 tonal-shift bg-[#131313] flat no-shadows">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 md:px-20 w-full max-w-[1440px] mx-auto">
+<div class="md:col-span-2">
+<div class="text-4xl font-black text-[#1a1a1a] mb-6 font-headline tracking-tighter">KINETIC</div>
+<p class="font-body text-on-surface-variant max-w-xs mb-8">Redefining human performance through the intersection of bio-mechanical data and high-intensity training.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-headline font-bold uppercase tracking-widest text-white mb-2">Platform</h4>
+<a class="font-['Space_Grotesk'] text-sm uppercase tracking-widest text-[#484847] hover:text-[#ff7436] transition-colors" href="#">Locations</a>
+<a class="font-['Space_Grotesk'] text-sm uppercase tracking-widest text-[#484847] hover:text-[#ff7436] transition-colors" href="#">Contact</a>
+<a class="font-['Space_Grotesk'] text-sm uppercase tracking-widest text-[#484847] hover:text-[#ff7436] transition-colors" href="#">Newsletter</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-headline font-bold uppercase tracking-widest text-white mb-2">Social</h4>
+<a class="font-['Space_Grotesk'] text-sm uppercase tracking-widest text-[#484847] hover:text-[#ff7436] transition-colors" href="#">Instagram</a>
+<a class="font-['Space_Grotesk'] text-sm uppercase tracking-widest text-[#484847] hover:text-[#ff7436] transition-colors" href="#">YouTube</a>
+</div>
+</div>
+<div class="mt-20 px-8 md:px-20 border-t border-outline-variant/10 pt-10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-['Space_Grotesk'] text-sm uppercase tracking-widest text-[#484847]">© 2024 KINETIC CYBER-PERFORMANCE. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-8">
+<a class="text-xs font-label uppercase text-[#484847] hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-xs font-label uppercase text-[#484847] hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>
