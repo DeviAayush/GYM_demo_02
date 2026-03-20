@@ -81,18 +81,18 @@
 <!-- TopNavBar -->
 <nav class="fixed top-0 w-full z-50 bg-surface/60 dark:bg-[#0e0e0e]/60 backdrop-blur-xl no-border bg-gradient-to-b from-[#1a1a1a] to-transparent shadow-[0_0_20px_rgba(243,255,202,0.1)]">
 <div class="flex justify-between items-center w-full px-8 py-4 max-w-[1440px] mx-auto">
-<div class="text-2xl font-black italic text-[#f3ffca] tracking-tighter font-['Space_Grotesk'] uppercase">
-                KINETIC
-            </div>
-<div class="hidden md:flex items-center gap-10 font-['Space_Grotesk'] uppercase tracking-tight">
-<a class="text-white/70 hover:text-[#f3ffca] transition-colors hover:scale-105 transition-transform duration-200" href="index.html">Home</a>
-<a class="text-white/70 hover:text-[#f3ffca] transition-colors hover:scale-105 transition-transform duration-200" href="classes_schedule.html">Classes</a>
-<a class="text-white/70 hover:text-[#f3ffca] transition-colors hover:scale-105 transition-transform duration-200" href="trainer_community.html">Trainers</a>
-<a class="text-[#f3ffca] border-b-2 border-[#f3ffca] pb-1 hover:scale-105 transition-transform duration-200" href="pricing.html">Pricing</a>
+<div class="text-2xl font-black italic text-[#f3ffca] tracking-tighter font-['Space_Grotesk'] uppercase">KINETIC</div>
+<div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-surface/95 backdrop-blur-xl md:static md:bg-transparent md:flex md:w-auto md:items-center flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-10 gap-4 md:gap-0 font-['Space_Grotesk'] uppercase tracking-tight p-6 md:p-0 border-t md:border-t-0 border-outline-variant/20">
+<a class="text-white/70 hover:text-[#f3ffca] transition-colors block md:inline" href="index.html">Home</a>
+<a class="text-white/70 hover:text-[#f3ffca] transition-colors block md:inline" href="classes_schedule.html">Classes</a>
+<a class="text-white/70 hover:text-[#f3ffca] transition-colors block md:inline" href="trainer_community.html">Trainers</a>
+<a class="text-[#f3ffca] border-b-2 border-[#f3ffca] pb-1 block md:inline" href="pricing.html">Pricing</a>
+<button class="w-full md:hidden bg-primary text-on-primary px-6 py-3 font-headline font-bold uppercase tracking-tight rounded-sm hover:scale-105 transition-transform duration-200 active:scale-95 duration-100 mt-4">Join Now</button>
 </div>
-<button class="bg-primary text-on-primary px-6 py-2 font-headline font-bold uppercase tracking-tight rounded-sm hover:scale-105 transition-transform duration-200 active:scale-95 duration-100">
-                Join Now
-            </button>
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 font-headline font-bold uppercase tracking-tight rounded-sm hover:scale-105 transition-transform duration-200 active:scale-95 duration-100">Join Now</button>
+<button id="mobile-menu-button" class="md:hidden text-[#f3ffca]">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
 </div>
 </nav>
 <main class="pt-32">
@@ -331,4 +331,34 @@
 </div>
 </div>
 </footer>
+<script>
+// Mobile Menu Toggle
+const mobileMenuButton = document.getElementById('mobile-menu-button');
+const mobileMenu = document.getElementById('mobile-menu');
+const mobileMenuIcon = mobileMenuButton.querySelector('.material-symbols-outlined');
+
+mobileMenuButton.addEventListener('click', () => {
+  mobileMenu.classList.toggle('hidden');
+  // Change icon based on menu state
+  if (mobileMenu.classList.contains('hidden')) {
+    mobileMenuIcon.textContent = 'menu';
+    mobileMenuIcon.setAttribute('data-icon', 'menu');
+  } else {
+    mobileMenuIcon.textContent = 'close';
+    mobileMenuIcon.setAttribute('data-icon', 'close');
+  }
+});
+
+// Close mobile menu when clicking on a link (for mobile users)
+const mobileLinks = mobileMenu.querySelectorAll('a');
+mobileLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    if (!mobileMenu.classList.contains('hidden')) {
+      mobileMenu.classList.add('hidden');
+      mobileMenuIcon.textContent = 'menu';
+      mobileMenuIcon.setAttribute('data-icon', 'menu');
+    }
+  });
+});
+</script>
 </body></html>
